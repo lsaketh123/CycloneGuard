@@ -1,0 +1,127 @@
+{
+  "national": {
+    "emergency": {
+      "number": "112",
+      "description": "National Emergency Number — Police, Fire, Ambulance",
+      "available": "24x7"
+    },
+    "ndrf": {
+      "name": "National Disaster Response Force (NDRF)",
+      "number": "011-24363260",
+      "toll_free": "1800-180-4567",
+      "website": "https://ndrf.gov.in",
+      "available": "24x7"
+    },
+    "imd_cyclone": {
+      "name": "India Meteorological Department — Cyclone Warning",
+      "website": "https://mausam.imd.gov.in",
+      "rsmc_website": "https://rsmcnewdelhi.imd.gov.in",
+      "phone": "011-24631913",
+      "available": "24x7"
+    },
+    "ndma": {
+      "name": "National Disaster Management Authority",
+      "website": "https://ndma.gov.in",
+      "helpline": "1078",
+      "available": "24x7"
+    },
+    "coast_guard": {
+      "name": "Indian Coast Guard",
+      "number": "1554",
+      "available": "24x7"
+    }
+  },
+  "locations": {
+    "Chennai": {
+      "district": "Chennai",
+      "state": "Tamil Nadu",
+      "ddma_name": "Chennai District Disaster Management Authority",
+      "ddma_phone": "044-25384520",
+      "collector_office": "044-25364936",
+      "state_control_room": "1070",
+      "fire": "101",
+      "police_control": "100",
+      "imd_regional": {
+        "name": "IMD Chennai Meteorological Centre",
+        "phone": "044-28270203",
+        "website": "https://www.imdchennai.gov.in"
+      },
+      "note": "For official cyclone track and warnings, visit mausam.imd.gov.in"
+    },
+    "Visakhapatnam": {
+      "district": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "ddma_name": "Visakhapatnam District Disaster Management Authority",
+      "ddma_phone": "0891-2567849",
+      "collector_office": "0891-2566888",
+      "state_control_room": "1070",
+      "fire": "101",
+      "police_control": "100",
+      "imd_regional": {
+        "name": "IMD Visakhapatnam Cyclone Warning Centre",
+        "phone": "0891-2543984",
+        "website": "https://cwcvizag.imd.gov.in"
+      },
+      "note": "Visakhapatnam is a primary cyclone warning centre for Bay of Bengal. Visit mausam.imd.gov.in for real-time warnings."
+    },
+    "Bhubaneswar": {
+      "district": "Khordha",
+      "state": "Odisha",
+      "ddma_name": "Khordha District Disaster Management Authority",
+      "ddma_phone": "0674-2536824",
+      "collector_office": "0674-2536261",
+      "state_control_room": "1070",
+      "osdma": {
+        "name": "Odisha State Disaster Management Authority",
+        "phone": "0674-2534177",
+        "website": "https://osdma.odisha.gov.in"
+      },
+      "fire": "101",
+      "police_control": "100",
+      "imd_regional": {
+        "name": "IMD Bhubaneswar Meteorological Centre",
+        "phone": "0674-2401445",
+        "website": "https://www.imdbbsr.gov.in"
+      },
+      "note": "For official cyclone track and warnings, visit mausam.imd.gov.in"
+    },
+    "Puri": {
+      "district": "Puri",
+      "state": "Odisha",
+      "ddma_name": "Puri District Disaster Management Authority",
+      "ddma_phone": "06752-222640",
+      "collector_office": "06752-223074",
+      "state_control_room": "1070",
+      "osdma": {
+        "name": "Odisha State Disaster Management Authority",
+        "phone": "0674-2534177",
+        "website": "https://osdma.odisha.gov.in"
+      },
+      "fire": "101",
+      "police_control": "100",
+      "imd_regional": {
+        "name": "IMD Bhubaneswar Meteorological Centre",
+        "phone": "0674-2401445",
+        "website": "https://www.imdbbsr.gov.in"
+      },
+      "note": "Puri is highly vulnerable to Bay of Bengal cyclones. Visit mausam.imd.gov.in for real-time warnings."
+    },
+    "Kakinada": {
+      "district": "Kakinada",
+      "state": "Andhra Pradesh",
+      "ddma_name": "Kakinada District Disaster Management Authority",
+      "ddma_phone": "0884-2362218",
+      "collector_office": "0884-2362800",
+      "state_control_room": "1070",
+      "fire": "101",
+      "police_control": "100",
+      "imd_regional": {
+        "name": "IMD Visakhapatnam Cyclone Warning Centre",
+        "phone": "0891-2543984",
+        "website": "https://cwcvizag.imd.gov.in"
+      },
+      "note": "Kakinada is in the Godavari delta cyclone-prone zone. Visit mausam.imd.gov.in for real-time warnings."
+    }
+  },
+  "data_note": "All contact numbers are sourced from official government websites. Verify at ndma.gov.in before use in production."
+}

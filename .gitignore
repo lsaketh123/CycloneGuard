@@ -1,0 +1,52 @@
+# ============================================================
+# CycloneGuard .gitignore
+# ============================================================
+
+# --- Secrets and credentials ---
+.env
+.streamlit/secrets.toml
+
+# --- Database ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Runtime logs (never commit log data) ---
+logs/*.jsonl
+logs/*.log
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Packaging / egg info ---
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# --- pytest cache ---
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# --- OS artefacts ---
+.DS_Store
+Thumbs.db
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo

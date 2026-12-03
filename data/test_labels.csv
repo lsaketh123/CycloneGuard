@@ -1,0 +1,11 @@
+location,river,rainfall_mm_24h,wind_speed_kmh,water_level_m,danger_level_m,warning_level_m,expected_risk,notes
+Chennai,Cooum,20,30,1.5,4.5,3.5,Low,Normal conditions
+Chennai,Adyar,40,45,3.2,5.2,4.0,Moderate,Moderate rainfall approaching warning threshold
+Chennai,Cooum,70,65,3.8,4.5,3.5,High,Water above warning level
+Chennai,Adyar,105,90,5.5,5.2,4.0,Severe,Water above danger level and rainfall >= 100mm
+Visakhapatnam,Sarada,15,25,1.2,4.0,3.0,Low,Calm conditions
+Visakhapatnam,Gosthani,65,60,2.9,3.8,2.8,High,Water above warning level
+Puri,Daya,110,95,5.3,5.0,3.8,Severe,Rainfall >= 100mm and water above danger level
+Bhubaneswar,Mahanadi,38,50,6.0,10.5,8.0,Moderate,Moderate rainfall only
+Kakinada,Godavari,80,75,13.5,16.0,12.0,High,Water above warning level
+Kakinada,Godavari,100,100,16.5,16.0,12.0,Severe,Rainfall == 100mm boundary and water above danger level

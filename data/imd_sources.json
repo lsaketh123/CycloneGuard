@@ -1,0 +1,60 @@
+{
+  "description": "Official Indian Meteorological Department (IMD) and disaster management sources. These URLs are displayed to users for authoritative real-time information. CycloneGuard does NOT fetch data from these URLs — it links to them.",
+  "imd_sources": [
+    {
+      "name": "IMD Cyclone Warning — Main Portal",
+      "url": "https://mausam.imd.gov.in",
+      "type": "portal",
+      "covers": "All India cyclone tracking, warnings, and bulletins"
+    },
+    {
+      "name": "RSMC New Delhi — Tropical Cyclone Advisories",
+      "url": "https://rsmcnewdelhi.imd.gov.in",
+      "type": "portal",
+      "covers": "Regional Specialised Meteorological Centre advisories for North Indian Ocean"
+    },
+    {
+      "name": "IMD Chennai — Tamil Nadu Regional Centre",
+      "url": "https://www.imdchennai.gov.in",
+      "type": "regional",
+      "covers": "Tamil Nadu, Puducherry coastal warnings"
+    },
+    {
+      "name": "IMD Visakhapatnam — Cyclone Warning Centre",
+      "url": "https://cwcvizag.imd.gov.in",
+      "type": "regional",
+      "covers": "Andhra Pradesh, north Bay of Bengal cyclone warnings"
+    },
+    {
+      "name": "IMD Bhubaneswar — Odisha Regional Centre",
+      "url": "https://www.imdbbsr.gov.in",
+      "type": "regional",
+      "covers": "Odisha coastal districts, west Bay of Bengal"
+    },
+    {
+      "name": "NDMA — National Disaster Management Authority",
+      "url": "https://ndma.gov.in",
+      "type": "authority",
+      "covers": "National disaster preparedness guidelines and advisories"
+    },
+    {
+      "name": "OSDMA — Odisha State Disaster Management Authority",
+      "url": "https://osdma.odisha.gov.in",
+      "type": "state_authority",
+      "covers": "Odisha state disaster response and shelter data"
+    },
+    {
+      "name": "AP SDMA — Andhra Pradesh Disaster Management",
+      "url": "https://apsdma.ap.gov.in",
+      "type": "state_authority",
+      "covers": "Andhra Pradesh disaster response and cyclone preparedness"
+    },
+    {
+      "name": "NDRF — National Disaster Response Force",
+      "url": "https://ndrf.gov.in",
+      "type": "response_force",
+      "covers": "NDRF battalion locations and deployment status"
+    }
+  ],
+  "note": "Always verify warnings through official IMD sources. This application shows SIMULATED data for demonstration. CycloneGuard is not an official warning system."
+}

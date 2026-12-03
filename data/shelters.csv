@@ -1,0 +1,17 @@
+name,location,latitude,longitude,capacity,available_capacity,contact,address,is_simulated
+Sri Ramakrishna Higher Secondary School,Chennai,13.0827,80.2707,350,280,044-25384520,"Anna Nagar West, Chennai - 600040, Tamil Nadu",true
+Vivekananda College Community Hall,Chennai,13.0569,80.2425,400,320,044-24785100,"Mylapore, Chennai - 600004, Tamil Nadu",true
+Nehru Indoor Stadium Relief Camp,Chennai,13.0878,80.2785,500,400,044-25383461,"Periamet, Chennai - 600003, Tamil Nadu",true
+Zilla Parishad High School Shelter,Chennai,13.1143,80.2329,300,240,044-26420000,"Ambattur, Chennai - 600053, Tamil Nadu",true
+Visakhapatnam Government Degree College,Visakhapatnam,17.6868,83.2185,450,360,0891-2567849,"Maharanipeta, Visakhapatnam - 530002, Andhra Pradesh",true
+AU Engineering College Ground Hall,Visakhapatnam,17.7231,83.3192,500,400,0891-2755001,"Andhra University Campus, Visakhapatnam - 530003, Andhra Pradesh",true
+Gajuwaka Community Hall,Visakhapatnam,17.6833,83.2167,300,240,0891-2588000,"Gajuwaka, Visakhapatnam - 530026, Andhra Pradesh",true
+Zilla Praja Parishad High School,Bhubaneswar,20.2961,85.8245,400,320,0674-2536824,"Unit-4, Bhubaneswar - 751001, Odisha",true
+Kalinga Stadium Relief Camp,Bhubaneswar,20.3025,85.8198,600,480,0674-2536261,"Nayapalli, Bhubaneswar - 751012, Odisha",true
+Baramunda Bus Terminal Shelter,Bhubaneswar,20.2641,85.7985,350,280,0674-2412030,"Baramunda, Bhubaneswar - 751003, Odisha",true
+Puri Government High School,Puri,19.8103,85.8314,300,240,06752-222640,"Grand Road, Puri - 752001, Odisha",true
+Shri Jagannath Temple Relief Camp,Puri,19.8047,85.8176,400,320,06752-223074,"Temple Road, Puri - 752001, Odisha",true
+Puri Beach Cyclone Shelter,Puri,19.7977,85.8260,500,400,06752-224400,"Sea Beach Road, Puri - 752001, Odisha",true
+Kakinada Government College,Kakinada,16.9891,82.2475,400,320,0884-2362218,"Jawaharlal Nehru Road, Kakinada - 533001, Andhra Pradesh",true
+DTCL Community Hall Kakinada,Kakinada,16.9674,82.2379,350,280,0884-2301522,"Main Road, Kakinada - 533003, Andhra Pradesh",true
+Rajiv Gandhi Indoor Stadium,Kakinada,16.9950,82.2340,500,400,0884-2362800,"Kakinada Port Area, Kakinada - 533001, Andhra Pradesh",true
